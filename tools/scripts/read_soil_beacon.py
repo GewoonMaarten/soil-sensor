@@ -1,10 +1,4 @@
-#!/usr/bin/env -S uv run --script
-# /// script
-# requires-python = ">=3.11"
-# dependencies = [
-#   "bleak",
-# ]
-# ///
+#!/usr/bin/env -S uv run python
 """Read raw soil sensor values from the BLE manufacturer payload.
 
 The firmware advertises authenticated manufacturer data with:
@@ -197,6 +191,12 @@ async def main() -> None:
         if args.timeout > 0:
             asyncio.get_running_loop().call_later(args.timeout, stop_event.set)
         await stop_event.wait()
+
+def sync_main() -> int:
+    """Synchronous wrapper for entry point."""
+    asyncio.run(main())
+    return 0
+
 
 if __name__ == "__main__":
     asyncio.run(main())

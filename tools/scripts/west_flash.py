@@ -1,3 +1,4 @@
+#!/usr/bin/env -S uv run python
 """Flash firmware to a device via `uv run west flash`.
 
 Must be run from the repository root after a successful build. Passes

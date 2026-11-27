@@ -1,3 +1,4 @@
+#!/usr/bin/env -S uv run python
 """Monitor device serial output for debugging.
 
 Reads a serial port and prints timestamped lines. Designed for agent use:

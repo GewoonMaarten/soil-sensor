@@ -1,3 +1,4 @@
+#!/usr/bin/env -S uv run python
 """Build firmware for a device via `uv run west build`.
 
 Runs from the repository root and wraps the usual build invocation:

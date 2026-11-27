@@ -4,8 +4,10 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
+
 dependencies = [
     "anytree>=2.13.0",
+    "bleak>=1.0.0",
     "canopen>=2.4.1",
     "cbor>=1.0.0",
     "clang-format>=15.0.0",
@@ -59,3 +61,17 @@ dependencies = [
     "windows-curses>=2.4.2 ; sys_platform == 'win32'",
     "yamllint>=1.38.0",
 ]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["tools"]
+
+[project.scripts]
+soil-read-beacon = "tools.scripts.read_soil_beacon:sync_main"
+soil-reset-board = "tools.scripts.reset_board:main"
+soil-serial-monitor = "tools.scripts.serial_monitor:main"
+soil-west-build = "tools.scripts.west_build:main"
+soil-west-flash = "tools.scripts.west_flash:main"

@@ -1,8 +1,4 @@
-#!/usr/bin/env -S uv run --script
-# /// script
-# requires-python = ">=3.11"
-# dependencies = []
-# ///
+#!/usr/bin/env -S uv run python
 """Reset the nRF5340 soil-sensor board via SEGGER J-Link so it re-advertises.
 
 The firmware advertises its BLE beacon exactly once on boot, then idles. To
