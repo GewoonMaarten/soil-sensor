@@ -161,12 +161,14 @@ int fdc1004_configure_measurement(struct fdc1004_device *dev,
 
 	if ((measurement_index >= FDC1004_MEASUREMENT_COUNT) || (config == NULL) ||
 	    (config->positive_input >= FDC1004_CHANNEL_COUNT) ||
-	    (config->negative_input >= FDC1004_CHANNEL_COUNT)) {
+	    (config->negative_input >= FDC1004_CHANNEL_COUNT) ||
+	    (config->capacitance_range > FDC1004_CAP_16_PF)) {
 		return -EINVAL;
 	}
 
 	register_value = ((uint16_t)(config->positive_input) << 13) |
-			 ((uint16_t)(config->negative_input) << 10);
+				 ((uint16_t)(config->negative_input) << 10) |
+				 ((uint16_t)(config->capacitance_range) << 8);
 	buf[0] = (uint8_t)(register_value >> 8);
 	buf[1] = (uint8_t)register_value;
 

@@ -22,6 +22,13 @@ enum fdc1004_rate {
 	FDC1004_RATE_400_SPS = 3,
 };
 
+enum fdc1004_capacitance_range {
+	FDC1004_CAP_4_PF = 0,
+	FDC1004_CAP_8_PF = 1,
+	FDC1004_CAP_12_PF = 2,
+	FDC1004_CAP_16_PF = 3,
+};
+
 typedef int (*fdc1004_i2c_write_fn)(const void *context,
 				    uint8_t address,
 				    const uint8_t *data,
@@ -47,6 +54,7 @@ struct fdc1004_device {
 struct fdc1004_measurement_config {
 	enum fdc1004_channel positive_input;
 	enum fdc1004_channel negative_input;
+	enum fdc1004_capacitance_range capacitance_range;
 };
 
 int fdc1004_init(struct fdc1004_device *dev, const struct fdc1004_io *io);

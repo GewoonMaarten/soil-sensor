@@ -81,6 +81,7 @@ static int soil_sensor_configure_device(void)
 	for (size_t i = 0; i < SOIL_SENSOR_COUNT; ++i) {
 		measurement_config.positive_input = logical_pad_inputs[i];
 		measurement_config.negative_input = FDC1004_CHANNEL_4;
+		measurement_config.capacitance_range = FDC1004_CAP_16_PF;
 
 		ret = fdc1004_configure_measurement(&soil_sensor_dev, i, &measurement_config);
 		if (ret < 0) {
