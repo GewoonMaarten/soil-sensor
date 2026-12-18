@@ -39,3 +39,6 @@ fp-info-cache
 #Generated files
 *.zip
 *.pdf
+
+# python
+__pycache__/

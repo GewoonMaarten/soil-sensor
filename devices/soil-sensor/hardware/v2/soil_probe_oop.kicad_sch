@@ -1282,6 +1282,16 @@
 	)
 	(wire
 		(pts
+			(xy 115.57 97.79) (xy 115.57 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15ae3636-b19c-45ee-95d0-f32ab26472ed")
+	)
+	(wire
+		(pts
 			(xy 132.08 76.2) (xy 138.43 76.2)
 		)
 		(stroke
@@ -1342,6 +1352,16 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 92.71) (xy 120.65 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b675af7-4657-4f3d-8cd2-33cf5028ccc7")
+	)
+	(wire
+		(pts
 			(xy 146.05 106.68) (xy 146.05 107.95)
 		)
 		(stroke
@@ -1399,16 +1419,6 @@
 			(type default)
 		)
 		(uuid "6bf13e62-4e0c-4237-95ee-ef11da227769")
-	)
-	(wire
-		(pts
-			(xy 115.57 105.41) (xy 115.57 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "71ddc31e-faa5-4759-81ee-f673224b743f")
 	)
 	(wire
 		(pts
@@ -1502,26 +1512,6 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 92.71) (xy 129.54 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad125298-54f3-4c1b-88ee-e91c43d76ed9")
-	)
-	(wire
-		(pts
-			(xy 120.65 97.79) (xy 129.54 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad24512a-2c33-4bf9-bfa7-a05cefa34454")
-	)
-	(wire
-		(pts
 			(xy 187.96 92.71) (xy 193.04 92.71)
 		)
 		(stroke
@@ -1529,6 +1519,16 @@
 			(type default)
 		)
 		(uuid "b1cbc76c-d8ce-491f-a013-e990a2c71dc9")
+	)
+	(wire
+		(pts
+			(xy 120.65 92.71) (xy 120.65 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b451b733-132e-4882-b0ca-75ef09c80719")
 	)
 	(wire
 		(pts
@@ -1592,6 +1592,16 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 97.79) (xy 115.57 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4dbcf00-6bee-428b-abec-3a211a2b1f6b")
+	)
+	(wire
+		(pts
 			(xy 138.43 74.93) (xy 138.43 76.2)
 		)
 		(stroke
@@ -1599,16 +1609,6 @@
 			(type default)
 		)
 		(uuid "d9a4aead-5117-4d2e-b905-ca5245e42b40")
-	)
-	(wire
-		(pts
-			(xy 120.65 105.41) (xy 120.65 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd258b10-d44f-44f7-b95c-bd99801776aa")
 	)
 	(wire
 		(pts
@@ -2355,7 +2355,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "SoilPad_OOP"
 			(at 118.11 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)

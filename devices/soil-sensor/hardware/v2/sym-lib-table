@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Soil_Sensorv1") (type "KiCad") (uri "${KIPRJMOD}/../../../../hardware-libs/symbols/Soil_Sensorv1.kicad_sym") (options "") (descr "Project custom symbols"))
+	(lib (name "Soil_Sensor") (type "KiCad") (uri "${KIPRJMOD}/../../../../hardware-libs/symbols/Soil_Sensor.kicad_sym") (options "") (descr "Project custom symbols"))
+)

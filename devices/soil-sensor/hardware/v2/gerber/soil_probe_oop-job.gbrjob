@@ -3,9 +3,9 @@
     "GenerationSoftware": {
       "Vendor": "KiCad",
       "Application": "Pcbnew",
-      "Version": "10.0.5"
+      "Version": "10.0.8"
     },
-    "CreationDate": "2026-08-16T21:55:32+02:00"
+    "CreationDate": "2026-12-07T22:25:13+01:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -14,11 +14,11 @@
       "Revision": "rev?"
     },
     "Size": {
-      "X": 29.05,
-      "Y": 107.918
+      "X": 25.1,
+      "Y": 118.468
     },
     "LayerNumber": 2,
-    "BoardThickness": 1.579,
+    "BoardThickness": 0.136,
     "Finish": "HAL lead-free"
   },
   "DesignRules": [
@@ -27,7 +27,7 @@
       "PadToPad": 0.2,
       "PadToTrack": 0.2,
       "TrackToTrack": 0.2,
-      "MinLineWidth": 0.25,
+      "MinLineWidth": 0.2,
       "TrackToRegion": 0.5,
       "RegionToRegion": 0.5
     }
@@ -41,6 +41,11 @@
     {
       "Path": "soil_probe_oop-B_Cu.gbr",
       "FileFunction": "Copper,L2,Bot",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "soil_probe_oop-F_Adhesive.gbr",
+      "FileFunction": "Glue,Top",
       "FilePolarity": "Positive"
     },
     {
@@ -92,32 +97,32 @@
     },
     {
       "Type": "SolderMask",
-      "Color": "Green",
+      "Color": "Yellow",
       "Thickness": 0.025,
       "Material": "Elpemer AS 2467 SM-DG",
       "Name": "Top Solder Mask"
     },
     {
       "Type": "Copper",
-      "Thickness": 0.035,
+      "Thickness": 0.018,
       "Name": "F.Cu"
     },
     {
       "Type": "Dielectric",
-      "Color": "R109G116B75",
-      "Thickness": 1.459,
-      "Material": "FR4",
+      "Color": "R205G130B0",
+      "Thickness": 0.05,
+      "Material": "Polyimide",
       "Name": "F.Cu/B.Cu",
       "Notes": "Type: dielectric layer 1 (from F.Cu to B.Cu)"
     },
     {
       "Type": "Copper",
-      "Thickness": 0.035,
+      "Thickness": 0.018,
       "Name": "B.Cu"
     },
     {
       "Type": "SolderMask",
-      "Color": "Green",
+      "Color": "Yellow",
       "Thickness": 0.025,
       "Material": "Elpemer AS 2467 SM-DG",
       "Name": "Bottom Solder Mask"
